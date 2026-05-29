@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Cek Hasil TKA SDIT DAARUL HASANAH</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Library untuk export PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Cek Hasil Nilai TKA</h1>
+
+  <input
+    type="text"
+    id="nisn"
+    placeholder="Masukkan NISN"
+  />
+
+  <input
+    type="text"
+    id="nama"
+    placeholder="Masukkan Nama Lengkap"
+  />
+
+  <button onclick="cekHasil()">
+    CEK HASIL TKA
+  </button>
+
+  <div id="hasil"></div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
